@@ -1,6 +1,10 @@
 ## Mini-UnionFS Project
 
-Author: Rishab Shetty
+Rishab Shetty: PES1UG23AM918
+Samarth M Bharadwaj: PES1UG23AM260
+Shashank Prashanth Karajagi: PES1UG23AM283
+Sanchit Etagi: PES1UG23AM268
+
 Course: Cloud Computing
 College: PES University
 
